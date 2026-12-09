@@ -1,0 +1,17 @@
+{
+  "name": "my-task-manager",
+  "version": "1.0.0",
+  "description": "A CLI task manager application with JSON persistence",
+  "type": "module",
+  "main": "src/taskManager.js",
+  "bin": {
+    "task-manager": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
