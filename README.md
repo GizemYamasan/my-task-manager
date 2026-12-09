@@ -1,5 +1,7 @@
 # my-task-manager
 
+[![CI](https://github.com/GizemYamasan/my-task-manager/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/GizemYamasan/my-task-manager/actions/workflows/ci.yml)
+
 A lightweight, zero-dependency CLI task manager and Node.js library with JSON file persistence. Built with native ES modules, `node:readline`, and the built-in `node:test` runner.
 
 ## Features
